@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix DARK KNIGHT — Gotham Nutrition Command Center",
+  "description": "A personal Batcave nutrition mission console tracking calories, macros, and hydration across daily night patrols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
